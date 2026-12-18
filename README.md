@@ -1,16 +1,45 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**heydarihesam390-lab/heydarihesam390-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hesam
 
-Here are some ideas to get you started:
+**Developer · Open-source contributor**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building thoughtful software experiences for Windows and Android.
+
+[![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+[![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![WinUI 3](https://img.shields.io/badge/WinUI_3-0078D4?style=flat-square&logo=windows&logoColor=white)](https://learn.microsoft.com/windows/apps/winui/winui3/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
+
+</div>
+
+---
+
+### About
+
+I enjoy building modern applications, refining user experiences, and contributing to open-source software.
+
+My main interests are Windows desktop development, Android apps, and clean, well-crafted interfaces.
+
+### Technologies
+
+| Area | Technologies |
+| --- | --- |
+| Languages | C#, Kotlin |
+| Windows | .NET, WPF, WinUI 3 |
+| Mobile | Android |
+
+### Open-source contributions
+
+- **[FluentFlyout #1315](https://github.com/unchihugo/FluentFlyout/pull/1315)** · Added a playback progress bar to the taskbar widget. **Merged**
+- **[FluentFlyout #1240](https://github.com/unchihugo/FluentFlyout/pull/1240)** · Added animated auto-hide for taskbar media controls. **Open**
+- **[BitChord #1028](https://github.com/kushagrasinghx/BitChord/pull/1028)** · Added Vazirmatn support for Persian lyrics. **Merged**
+
+---
+
+<div align="center">
+
+*Learning by building. Growing through collaboration.*
+
+</div>
