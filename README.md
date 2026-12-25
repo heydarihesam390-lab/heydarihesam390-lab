@@ -40,6 +40,28 @@ My main interests are Windows desktop development, Android apps, and clean, well
 
 <div align="center">
 
+### Activity
+
+<sub>A snapshot of my work, contributions, and consistency over time.</sub>
+
+<br/>
+
+<img
+  src="https://github-readme-stats.vercel.app/api?username=heydarihesam390-lab&show_icons=true&hide_border=true&bg_color=00000000&title_color=0078D4&icon_color=38BDF8&text_color=8B949E&ring_color=0078D4"
+  alt="GitHub Stats"
+  width="495"
+/>
+
+<br/><br/>
+
+<img
+  src="https://streak-stats.demolab.com?user=heydarihesam390-lab&hide_border=true&background=00000000&ring=0078D4&fire=38BDF8&currStreakLabel=0078D4&sideLabels=8B949E&dates=6E7681&currStreakNum=C9D1D9&sideNums=C9D1D9"
+  alt="Contribution Streak"
+  width="495"
+/>
+
+<br/>
+
 *Learning by building. Growing through collaboration.*
 
 </div>
