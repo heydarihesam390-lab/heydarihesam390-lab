@@ -70,12 +70,6 @@ My main interests are Windows desktop development, Android apps, and clean, well
 </p>
 
 </div>
-### Open-source contributions
-
-- **[FluentFlyout #1315](https://github.com/unchihugo/FluentFlyout/pull/1315)** · Added a playback progress bar to the taskbar widget. **Merged**
-- **[FluentFlyout #1240](https://github.com/unchihugo/FluentFlyout/pull/1240)** · Added animated auto-hide for taskbar media controls. **Open**
-- **[BitChord #1028](https://github.com/kushagrasinghx/BitChord/pull/1028)** · Added Vazirmatn support for Persian lyrics. **Merged**
-
 ---
 
 <div align="center">
