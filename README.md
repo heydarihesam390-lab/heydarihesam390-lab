@@ -42,6 +42,11 @@ My main interests are Windows desktop development, Android apps, and clean, well
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Fluent_UI-0078D4?style=for-the-badge&logo=fluentui&logoColor=white" alt="Fluent UI React" />
+  <img src="https://img.shields.io/badge/Motion-FFFFFF?style=for-the-badge&logo=framer&logoColor=0055FF" alt="Motion" />
+  <img src="https://img.shields.io/badge/Lucide-000000?style=for-the-badge&logo=lucide&logoColor=white" alt="Lucide React" />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
 </p>
 
 **Windows Development**
