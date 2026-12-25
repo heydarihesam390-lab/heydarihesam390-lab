@@ -70,6 +70,7 @@ My main interests are Windows desktop development, Android apps, and clean, well
 </p>
 
 </div>
+
 ---
 
 <div align="center">
