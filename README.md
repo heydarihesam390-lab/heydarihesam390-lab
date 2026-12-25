@@ -84,7 +84,7 @@ My main interests are Windows desktop development, Android apps, and clean, well
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=heydarihesam390-lab&theme=transparent&title_color=0078D4&text_color=8B949E&bg_color=00000000&border_color=00000000&icon_color=38BDF8&chart_color=0078D4" alt="GitHub Stats" width="92%" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=heydarihesam390-lab&theme=transparent&title_color=0078D4&text_color=8B949E&bg_color=00000000&border_color=00000000&icon_color=38BDF8&chart_color=0078D4" alt="GitHub Stats" width="80%" />
     </td>
     <td width="50%" align="center" valign="middle">
       <img src="https://streak-stats.demolab.com?user=heydarihesam390-lab&hide_border=true&background=00000000&ring=0078D4&fire=38BDF8&currStreakLabel=0078D4&sideLabels=8B949E&dates=6E7681&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="Contribution Streak" width="100%" />
