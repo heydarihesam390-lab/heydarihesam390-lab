@@ -82,14 +82,6 @@ My main interests are Windows desktop development, Android apps, and clean, well
 
 <div align="center">
 
-<a href="https://t.me/HESAM_390"><img alt="Telegram @HESAM_390" src="https://img.shields.io/badge/Telegram-%40HESAM__390-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-
-<br/>
-
-<a href="mailto:heydarihesam390@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg" width="19" height="16" alt="Gmail"/> <img alt="heydarihesam390@gmail.com" src="https://img.shields.io/badge/Email-heydarihesam390%40gmail.com-EA4335?style=for-the-badge"/></a>
-
-<br/>
-
-<a href="mailto:heydarihesam365@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg" width="19" height="16" alt="Gmail"/> <img alt="heydarihesam365@gmail.com" src="https://img.shields.io/badge/Email-heydarihesam365%40gmail.com-EA4335?style=for-the-badge"/></a>
+<a href="https://t.me/HESAM_390"><img alt="Telegram @HESAM_390" src="https://img.shields.io/badge/Telegram-%40HESAM__390-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a> <a href="mailto:heydarihesam390@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg" width="19" height="16" alt="Gmail"/> <img alt="heydarihesam390@gmail.com" src="https://img.shields.io/badge/Email-heydarihesam390%40gmail.com-EA4335?style=for-the-badge"/></a> <a href="mailto:heydarihesam365@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg" width="19" height="16" alt="Gmail"/> <img alt="heydarihesam365@gmail.com" src="https://img.shields.io/badge/Email-heydarihesam365%40gmail.com-EA4335?style=for-the-badge"/></a>
 
 </div>
