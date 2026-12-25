@@ -22,14 +22,27 @@ I enjoy building modern applications, refining user experiences, and contributin
 
 My main interests are Windows desktop development, Android apps, and clean, well-crafted interfaces.
 
-### Technologies
+### Tech Stack
 
-| Area | Technologies |
-| --- | --- |
-| Languages | C#, Kotlin |
-| Windows | .NET, WPF, WinUI 3 |
-| Mobile | Android |
+<div align="center">
 
+**Languages**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+**Windows Development**
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![WPF](https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=windows&logoColor=white) ![WinUI 3](https://img.shields.io/badge/WinUI_3-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
+
+**Mobile**
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
 ### Open-source contributions
 
 - **[FluentFlyout #1315](https://github.com/unchihugo/FluentFlyout/pull/1315)** · Added a playback progress bar to the taskbar widget. **Merged**
@@ -69,27 +82,25 @@ My main interests are Windows desktop development, Android apps, and clean, well
 
 ### Let's Talk
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://t.me/HESAM_390">
-        <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="30" height="30" alt="Telegram" />
-        <br/><strong>@HESAM_390</strong>
-      </a>
-    </td>
-    <td align="center" width="33%">
-      <a href="mailto:heydarihesam390@gmail.com">
-        <img src="https://www.gstatic.com/images/branding/product/1x/gmail_2020q4_48dp.png" width="30" height="30" alt="Gmail" />
-        <br/><strong>heydarihesam390@gmail.com</strong>
-      </a>
-    </td>
-    <td align="center" width="33%">
-      <a href="mailto:heydarihesam365@gmail.com">
-        <img src="https://www.gstatic.com/images/branding/product/1x/gmail_2020q4_48dp.png" width="30" height="30" alt="Gmail" />
-        <br/><strong>heydarihesam365@gmail.com</strong>
-      </a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://t.me/HESAM_390">
+    <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="26" height="26" alt="Telegram" />
+    &nbsp; <strong>@HESAM_390</strong>
+  </a>
+</p>
+
+<p>
+  <a href="mailto:heydarihesam390@gmail.com">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg" width="28" height="23" alt="Gmail" />
+    &nbsp; <strong>heydarihesam390@gmail.com</strong>
+  </a>
+</p>
+
+<p>
+  <a href="mailto:heydarihesam365@gmail.com">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg" width="28" height="23" alt="Gmail" />
+    &nbsp; <strong>heydarihesam365@gmail.com</strong>
+  </a>
+</p>
 
 </div>
