@@ -62,3 +62,13 @@ My main interests are Windows desktop development, Android apps, and clean, well
 *Learning by building. Growing through collaboration.*
 
 </div>
+
+---
+
+<div align="center">
+
+### Let's Talk
+
+<a href="https://t.me/HESAM_390">Telegram</a> · <a href="mailto:heydarihesam390@gmail.com">Email</a> · <a href="mailto:heydarihesam365@gmail.com">Alternative Email</a>
+
+</div>
