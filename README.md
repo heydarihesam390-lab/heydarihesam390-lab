@@ -69,6 +69,27 @@ My main interests are Windows desktop development, Android apps, and clean, well
 
 ### Let's Talk
 
-<a href="https://t.me/HESAM_390">Telegram</a> · <a href="mailto:heydarihesam390@gmail.com">Email</a> · <a href="mailto:heydarihesam365@gmail.com">Alternative Email</a>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://t.me/HESAM_390">
+        <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="30" height="30" alt="Telegram" />
+        <br/><strong>@HESAM_390</strong>
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="mailto:heydarihesam390@gmail.com">
+        <img src="https://www.gstatic.com/images/branding/product/1x/gmail_2020q4_48dp.png" width="30" height="30" alt="Gmail" />
+        <br/><strong>heydarihesam390@gmail.com</strong>
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="mailto:heydarihesam365@gmail.com">
+        <img src="https://www.gstatic.com/images/branding/product/1x/gmail_2020q4_48dp.png" width="30" height="30" alt="Gmail" />
+        <br/><strong>heydarihesam365@gmail.com</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
