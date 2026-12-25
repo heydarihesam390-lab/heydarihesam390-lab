@@ -82,25 +82,12 @@ My main interests are Windows desktop development, Android apps, and clean, well
 
 ### Let's Talk
 
-<p>
-  <a href="https://t.me/HESAM_390">
-    <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="26" height="26" alt="Telegram" />
-    &nbsp; <strong>@HESAM_390</strong>
-  </a>
-</p>
-
-<p>
-  <a href="mailto:heydarihesam390@gmail.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg" width="28" height="23" alt="Gmail" />
-    &nbsp; <strong>heydarihesam390@gmail.com</strong>
-  </a>
-</p>
-
-<p>
-  <a href="mailto:heydarihesam365@gmail.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg" width="28" height="23" alt="Gmail" />
-    &nbsp; <strong>heydarihesam365@gmail.com</strong>
-  </a>
+<p align="center">
+  <a href="https://t.me/HESAM_390"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="26" height="26" alt="Telegram" />&nbsp; <strong>@HESAM_390</strong></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:heydarihesam390@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg" width="28" height="23" alt="Gmail" />&nbsp; <strong>heydarihesam390@gmail.com</strong></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:heydarihesam365@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Gmail_icon_%282026%29.svg" width="28" height="23" alt="Gmail" />&nbsp; <strong>heydarihesam365@gmail.com</strong></a>
 </p>
 
 </div>
