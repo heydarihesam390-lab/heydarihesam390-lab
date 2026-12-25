@@ -84,14 +84,10 @@ My main interests are Windows desktop development, Android apps, and clean, well
 
 <div align="center">
 
-<a href="https://t.me/HESAM_390"><img alt="Telegram @HESAM_390" src="https://img.shields.io/badge/Telegram-%40HESAM__390-26A5E4?style=for-the-badge"/></a>
-
-<br/>
-
-<a href="mailto:heydarihesam390@gmail.com"><img alt="Email heydarihesam390@gmail.com" src="https://img.shields.io/badge/Email-heydarihesam390%40gmail.com-EA4335?style=for-the-badge"/></a>
-
-<br/>
-
-<a href="mailto:heydarihesam365@gmail.com"><img alt="Email heydarihesam365@gmail.com" src="https://img.shields.io/badge/Email-heydarihesam365%40gmail.com-EA4335?style=for-the-badge"/></a>
+<a href="https://t.me/HESAM_390"><img alt="Telegram @HESAM_390" src="https://img.shields.io/badge/Telegram-%40HESAM__390-26A5E4?style=flat"/></a>
+&nbsp;
+<a href="mailto:heydarihesam390@gmail.com"><img alt="Email heydarihesam390@gmail.com" src="https://img.shields.io/badge/Email-heydarihesam390%40gmail.com-EA4335?style=flat"/></a>
+&nbsp;
+<a href="mailto:heydarihesam365@gmail.com"><img alt="Email heydarihesam365@gmail.com" src="https://img.shields.io/badge/Email-heydarihesam365%40gmail.com-EA4335?style=flat"/></a>
 
 </div>
